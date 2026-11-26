@@ -1,0 +1,151 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assignment No 3</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 10px;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            width: 100%;
+            height: 65px;
+            background-color: #303030;
+            display: flex;
+            align-items: center;
+            padding: 0 15px;
+            box-sizing: border-box;
+        }
+
+        .logo {
+            color: white;
+            font-size: 30px;
+            margin-right: 15px;
+        }
+
+        .navbar a {
+            color: white;
+            background-color: #111111;
+            text-decoration: none;
+            font-size: 10px;
+            padding: 12px 10px;
+            border-radius: 5px;
+            margin-right: 5px;
+        }
+
+        /* Search Bar */
+        .search {
+            margin-left: auto;
+            display: flex;
+            gap: 5px;
+        }
+
+        .search input[type="text"] {
+            width: 140px;
+            height: 25px;
+            font-size: 10px;
+        }
+
+        .search input[type="submit"] {
+            width: 100px;
+            height: 30px;
+            font-size: 10px;
+        }
+
+        /* Picture Slider */
+        .slider {
+            width: 100%;
+            height: 285px;
+            background-image: url("image.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .slider p {
+            color: white;
+            font-size: 14px;
+        }
+
+        /* Image Boxes */
+        .gallery {
+            width: 100%;
+            background-color: #e8e4e4;
+            padding: 12px 10px;
+            box-sizing: border-box;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px 10px;
+        }
+
+        .box {
+            height: 143px;
+            background-color: #c4c4c4;
+        }
+
+        /* Footer */
+        .footer {
+            width: 100%;
+            height: 45px;
+            background-color: #303030;
+            color: white;
+            text-align: center;
+            padding: 1px;
+            box-sizing: border-box;
+            font-size: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">●</div>
+
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact</a>
+
+        <div class="search">
+            <input type="text" placeholder="Enter your query">
+            <input type="submit" value="Search">
+        </div>
+
+    </div>
+
+    <div class="slider">
+        <p>This is the slider. It is shown as a text here.</p>
+    </div>
+
+    <div class="gallery">
+
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+
+    </div>
+
+    <div class="footer">
+        <p>Developed by SE-5 Team Web Programming</p>
+    </div>
+
+</body>
+</html>
+```
